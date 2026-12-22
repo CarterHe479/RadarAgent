@@ -1,5 +1,10 @@
 # RadarAgent
 
+**RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding**  
+Shuang He, Yixuan Gao, Rajalakshmi Nandakumar · HumanSys 2026
+
+[arXiv:2612.32980](https://arxiv.org/abs/2612.32980) · [PDF](https://arxiv.org/pdf/2612.32980) · [ACM Digital Library](https://doi.org/10.1145/3842436.3843801)
+
 An LLM agent system for radar-based human motion understanding.  
 Built on **Qwen 3 8B** with tool-calling — no radar tokeniser training required.
 
